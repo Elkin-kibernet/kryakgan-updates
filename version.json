@@ -1,8 +1,10 @@
 {
   "latest_version": "0.5.0",
   "min_required_version": "0.5.0",
-  "title": "Вышло обновление Кряк Ган!",
-  "changelog": "Первая версия: песочница, конструктор оружия, боты и кино-режим.",
+  "title": "ВЫШЛО ОБНОВЛЕНИЕ КРЯК ГАНА!",
+  "changelog": "Первый публичный релиз Кряк Ган v0.5.0:\n• Арена, Физган, Тулган и Конструктор оружия\n• Мультиплеер по локальной сети и IP\n• Скачай свежий APK в нашем Telegram!",
+  "button_text": "СКАЧАТЬ В TELEGRAM",
+  "later_text": "Позже",
   "download_url": "https://t.me/KryakGan",
   "telegram_url": "https://t.me/KryakGan"
 }
